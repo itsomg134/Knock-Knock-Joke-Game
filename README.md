@@ -3,10 +3,12 @@
 An interactive, classic “Knock Knock” joke game built with **HTML, CSS, and vanilla JavaScript**.  
 Test your wit, choose the correct punchline setup, and enjoy a collection of silly door jokes — all with a playful wooden-door interface.
 
-**Live Demo** – *(Add your GitHub Pages or hosting link here)*
+<img width="1877" height="954" alt="image" src="https://github.com/user-attachments/assets/47062bf8-19e7-49fc-80a9-cc86ab11c59b" />
 
-![Game Screenshot](https://via.placeholder.com/800x400?text=Knock+Knock+Game+Preview)  
-*(Replace with actual screenshot of your game)*
+---
+
+<img width="1882" height="1064" alt="image" src="https://github.com/user-attachments/assets/f796e556-90ee-4624-a752-9e887bb14f9b" />
+
 
 ---
 
